@@ -14,8 +14,6 @@ Garanhuns, Pernambuco, Brasil
 
 Graduanda em Ciência da Computação na **Universidade Federal do agreste de Pernambuco**. Desenvolvo interfaces web com React, Next.js e TypeScript, APIs com Java/Spring Boot e scripts/modelos em Python voltados a dados.
 
-## Atualmente
-
 - Desenvolvedora Front-end (bolsista FACEPE) no sistema de monitoramento de inventário de bens, atuando com Next.js, TypeScript, integração de APIs REST e testes unitários com Jest
 - Aprofundando estudos em desenvolvimento de sistemas, bancos de dados relacionais (PostgreSQL/SQL) e Python aplicado a dados
 
